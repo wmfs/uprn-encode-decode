@@ -1,3 +1,22 @@
+## [1.3.0](https://github.com/wmfs/uprn-encode-decode/compare/v1.2.1...v1.3.0) (2026-12-01)
+
+### New Feature(s) :rocket:
+
+* force build - check publishing ([3884687](https://github.com/wmfs/uprn-encode-decode/commit/38846879c1c5a67479295cc8054171f71222acf6))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency mocha to v12 ([#230](https://github.com/wmfs/uprn-encode-decode/issues/230)) ([d9be601](https://github.com/wmfs/uprn-encode-decode/commit/d9be601355bc869cea4da0de2c8c0d04d3d831cd))
+* **deps-dev:** update dependency nyc to v18 ([#227](https://github.com/wmfs/uprn-encode-decode/issues/227)) ([7a9fd2a](https://github.com/wmfs/uprn-encode-decode/commit/7a9fd2a2f236f90cf2e64e3a3ff211eb4f572dc8))
+* **deps-dev:** update semantic-release monorepo ([#229](https://github.com/wmfs/uprn-encode-decode/issues/229)) ([5521e8b](https://github.com/wmfs/uprn-encode-decode/commit/5521e8b3e010c149f78ac9dbe180b746f247b596))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([5543d28](https://github.com/wmfs/uprn-encode-decode/commit/5543d286c1e12c22217e62bf3c254c6719350ef7))
+* use github-app-token orb for release token [sc-34101] ([#232](https://github.com/wmfs/uprn-encode-decode/issues/232)) ([15a019a](https://github.com/wmfs/uprn-encode-decode/commit/15a019ab256c502a2e91992825a3acf4387a04cd))
+* use shared renovate preset [sc-34117] ([#231](https://github.com/wmfs/uprn-encode-decode/issues/231)) ([134ed60](https://github.com/wmfs/uprn-encode-decode/commit/134ed60701e53c39d76cdb50fa3de80d9bdad78a))
+* use wmfs/tymly-ci@1 [sc-34622] ([#238](https://github.com/wmfs/uprn-encode-decode/issues/238)) ([5bfb5b9](https://github.com/wmfs/uprn-encode-decode/commit/5bfb5b9dbcb53fe202b16f976e09f04b19586ed6))
+
 ## [1.2.1](https://github.com/wmfs/uprn-encode-decode/compare/v1.2.0...v1.2.1) (2026-08-13)
 
 ### Bug Fix(es) :bug:
