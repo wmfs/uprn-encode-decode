@@ -1,3 +1,13 @@
+## [1.4.0](https://github.com/wmfs/uprn-encode-decode/compare/v1.3.0...v1.4.0) (2026-12-03)
+
+### New Feature(s) :rocket:
+
+* **(pin 262) crr dd:** [sc-34387] search phase 1 ([#239](https://github.com/wmfs/uprn-encode-decode/issues/239)) ([f3b0cb6](https://github.com/wmfs/uprn-encode-decode/commit/f3b0cb64be25d2919a3733cacc830951b71ecc3e))
+
+### Build system dependencies :hammer:
+
+* update publishConfig ([50eaf25](https://github.com/wmfs/uprn-encode-decode/commit/50eaf250f44b1b64ae4c1c3929015b7ee3d1afc9))
+
 ## [1.3.0](https://github.com/wmfs/uprn-encode-decode/compare/v1.2.1...v1.3.0) (2026-12-01)
 
 ### New Feature(s) :rocket:
